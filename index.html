@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #222;
+            font-family: Arial, sans-serif;
+        }
+
+        .calculator {
+            width: 340px;
+            padding: 15px;
+            background: #1C1C1C;
+            border-radius: 20px;
+        }
+
+        #display {
+            color: white;
+            font-size: 48px;
+            text-align: right;
+            padding: 25px 10px;
+            min-height: 100px;
+            overflow: hidden;
+        }
+
+        .buttons {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 8px;
+        }
+
+        button {
+            border: none;
+            border-radius: 50%;
+            width: 68px;
+            height: 68px;
+            font-size: 25px;
+            cursor: pointer;
+            background: #505050;
+            color: white;
+        }
+
+        button:active {
+            filter: brightness(1.4);
+        }
+
+        .top {
+            background: #D4D4D2;
+            color: #1C1C1C;
+        }
+
+        .operator {
+            background: #FF9500;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="calculator">
+        <div id="display">0</div>
+
+        <div class="buttons">
+            <button class="key top">AC</button>
+            <button class="key top">+/-</button>
+            <button class="key top">%</button>
+            <button class="key operator">÷</button>
+
+            <button class="key">7</button>
+            <button class="key">8</button>
+            <button class="key">9</button>
+            <button class="key operator">×</button>
+
+            <button class="key">4</button>
+            <button class="key">5</button>
+            <button class="key">6</button>
+            <button class="key operator">-</button>
+
+            <button class="key">1</button>
+            <button class="key">2</button>
+            <button class="key">3</button>
+            <button class="key operator">+</button>
+
+            <button class="key">0</button>
+            <button class="key">.</button>
+            <button class="key">√</button>
+            <button class="key operator">=</button>
+        </div>
+    </div>
+
+    <script type="py" src="./main.py"></script>
+</body>
+</html>
